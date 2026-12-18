@@ -1,0 +1,6 @@
+## Interface: 16001
+## Title: Wyatt's Gift
+## Notes: Log in to open it.
+## Version: 1.6.3
+## SavedVariablesPerCharacter: RuCompanionDB
+main.lua
